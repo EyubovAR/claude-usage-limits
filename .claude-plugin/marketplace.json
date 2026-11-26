@@ -1,0 +1,11 @@
+{
+  "name": "claude-usage-limits",
+  "owner": { "name": "EyubovAR" },
+  "plugins": [
+    {
+      "name": "usage-limits",
+      "source": "./",
+      "description": "Shows the 5-hour usage limit as a thin bar above the prompt; the weekly limit on hover"
+    }
+  ]
+}
